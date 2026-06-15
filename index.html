@@ -1,0 +1,1505 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Shree Gayatri Machinery & Tools Center in Parbhani offers industrial machinery, machine tools, power tools, welding equipment, workshop tools and accessories."
+    />
+    <meta name="keywords" content="machine tools Parbhani, welding machines, power tools, drilling machines, workshop equipment, Shree Gayatri Machinery" />
+    <meta name="author" content="Vaishnavi Choudhari" />
+    <meta property="og:title" content="Shree Gayatri Machinery & Tools Center" />
+    <meta property="og:description" content="Premium industrial machinery, machine tools, power tools and workshop accessories in Parbhani, Maharashtra." />
+    <meta property="og:type" content="website" />
+    <title>Shree Gayatri Machinery & Tools Center | Industrial Machinery & Tools</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --navy: #071827;
+        --blue: #0f2d4a;
+        --steel: #64748b;
+        --orange: #f97316;
+        --amber: #f59e0b;
+        --smoke: #e2e8f0;
+        --paper: #f8fafc;
+        --card: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --border: rgba(15, 23, 42, 0.12);
+        --shadow: 0 22px 70px rgba(15, 45, 74, 0.18);
+      }
+
+      body.dark {
+        --paper: #071827;
+        --card: rgba(255, 255, 255, 0.08);
+        --text: #ffffff;
+        --muted: #cbd5e1;
+        --border: rgba(255, 255, 255, 0.14);
+        --shadow: 0 26px 90px rgba(0, 0, 0, 0.3);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        min-width: 320px;
+        background: var(--paper);
+        color: var(--text);
+        font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+
+      img {
+        display: block;
+        max-width: 100%;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      button,
+      input,
+      textarea {
+        font: inherit;
+      }
+
+      .loader {
+        position: fixed;
+        inset: 0;
+        z-index: 100;
+        display: grid;
+        place-items: center;
+        background: var(--navy);
+        color: white;
+        transition: opacity 0.5s ease, visibility 0.5s ease;
+      }
+
+      .loader.hide {
+        opacity: 0;
+        visibility: hidden;
+      }
+
+      .loader-logo,
+      .brand-logo {
+        display: grid;
+        place-items: center;
+        border-radius: 8px;
+        background: var(--orange);
+        color: white;
+        font-weight: 900;
+        box-shadow: 0 18px 60px rgba(249, 115, 22, 0.35);
+      }
+
+      .loader-logo {
+        width: 82px;
+        height: 82px;
+        margin: 0 auto 18px;
+        font-size: 30px;
+        animation: float 2.2s ease-in-out infinite;
+      }
+
+      .navbar {
+        position: fixed;
+        inset: 0 0 auto;
+        z-index: 60;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        background: rgba(7, 24, 39, 0.84);
+        backdrop-filter: blur(18px);
+      }
+
+      .nav-inner,
+      .container {
+        width: min(1180px, calc(100% - 32px));
+        margin: 0 auto;
+      }
+
+      .nav-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 78px;
+        gap: 18px;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        min-width: 0;
+        color: white;
+      }
+
+      .brand-logo {
+        width: 46px;
+        height: 46px;
+        flex: 0 0 auto;
+      }
+
+      .brand-title {
+        display: block;
+        font-weight: 900;
+        line-height: 1.1;
+      }
+
+      .brand-subtitle {
+        display: block;
+        margin-top: 2px;
+        color: #fed7aa;
+        font-size: 12px;
+        font-weight: 700;
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .nav-links a,
+      .icon-button {
+        border: 1px solid transparent;
+        border-radius: 8px;
+        color: #e2e8f0;
+        font-size: 14px;
+        font-weight: 800;
+        transition: 0.25s ease;
+      }
+
+      .nav-links a {
+        padding: 10px 13px;
+      }
+
+      .nav-links a:hover,
+      .nav-links a.active,
+      .icon-button:hover {
+        background: rgba(255, 255, 255, 0.12);
+        color: white;
+      }
+
+      .nav-actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .icon-button {
+        display: grid;
+        width: 44px;
+        height: 44px;
+        place-items: center;
+        border-color: rgba(255, 255, 255, 0.14);
+        background: rgba(255, 255, 255, 0.08);
+        cursor: pointer;
+      }
+
+      .menu-button {
+        display: none;
+      }
+
+      .hero {
+        position: relative;
+        min-height: 100vh;
+        overflow: hidden;
+        padding-top: 78px;
+        color: white;
+      }
+
+      .hero-bg {
+        position: absolute;
+        inset: -80px 0 0;
+        background: linear-gradient(115deg, rgba(7, 24, 39, 0.94), rgba(7, 24, 39, 0.82), rgba(15, 45, 74, 0.58)),
+          url("https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1800&q=85") center/cover;
+        transform: translateY(var(--parallax, 0));
+      }
+
+      .hero::after {
+        position: absolute;
+        inset: 0;
+        content: "";
+        background-image: linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+        background-size: 44px 44px;
+        opacity: 0.22;
+      }
+
+      .hero-inner {
+        position: relative;
+        z-index: 1;
+        display: grid;
+        min-height: calc(100vh - 78px);
+        grid-template-columns: 1.08fr 0.92fr;
+        align-items: center;
+        gap: 46px;
+        padding: 60px 0;
+      }
+
+      .eyebrow {
+        margin: 0 0 14px;
+        color: #fed7aa;
+        font-size: 13px;
+        font-weight: 900;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+      }
+
+      h1,
+      h2,
+      h3,
+      p {
+        margin-top: 0;
+      }
+
+      .hero h1 {
+        margin-bottom: 18px;
+        font-size: clamp(42px, 7vw, 82px);
+        font-weight: 900;
+        letter-spacing: 0;
+        line-height: 1.02;
+      }
+
+      .typing {
+        display: inline-block;
+        max-width: 100%;
+        overflow: hidden;
+        border-right: 2px solid var(--orange);
+        color: #f8fafc;
+        font-size: clamp(18px, 2.4vw, 28px);
+        font-weight: 800;
+        white-space: nowrap;
+        animation: typing 4s steps(42, end) infinite alternate;
+      }
+
+      .hero-text {
+        max-width: 680px;
+        margin: 24px 0 0;
+        color: #dbeafe;
+        font-size: 18px;
+        line-height: 1.8;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+        margin-top: 30px;
+      }
+
+      .btn {
+        position: relative;
+        display: inline-flex;
+        min-height: 48px;
+        align-items: center;
+        justify-content: center;
+        gap: 9px;
+        overflow: hidden;
+        border: 0;
+        border-radius: 8px;
+        padding: 13px 19px;
+        background: var(--orange);
+        color: white;
+        cursor: pointer;
+        font-weight: 900;
+        box-shadow: 0 18px 60px rgba(249, 115, 22, 0.28);
+        transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+      }
+
+      .btn::before {
+        position: absolute;
+        inset: 0 auto 0 -70%;
+        width: 42%;
+        content: "";
+        background: rgba(255, 255, 255, 0.28);
+        transform: skewX(-18deg);
+        animation: shine 3s linear infinite;
+      }
+
+      .btn span {
+        position: relative;
+      }
+
+      .btn:hover {
+        transform: translateY(-3px);
+        background: #fb923c;
+      }
+
+      .btn.secondary,
+      .btn.light {
+        border: 1px solid rgba(255, 255, 255, 0.22);
+        background: rgba(255, 255, 255, 0.1);
+        box-shadow: none;
+      }
+
+      .btn.light {
+        background: white;
+        color: var(--blue);
+      }
+
+      .btn.secondary::before,
+      .btn.light::before {
+        display: none;
+      }
+
+      .counter-grid {
+        display: grid;
+        gap: 16px;
+      }
+
+      .glass-card {
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(16px);
+        box-shadow: 0 22px 80px rgba(0, 0, 0, 0.18);
+        transition: transform 0.25s ease;
+      }
+
+      .glass-card:hover {
+        transform: translateY(-7px);
+      }
+
+      .counter {
+        padding: 24px;
+      }
+
+      .counter strong {
+        display: block;
+        color: #fed7aa;
+        font-size: 42px;
+        font-weight: 900;
+      }
+
+      .counter span {
+        color: #e2e8f0;
+        font-weight: 800;
+      }
+
+      .section {
+        padding: 86px 0;
+      }
+
+      .section.dark-band {
+        background: var(--blue);
+        color: white;
+      }
+
+      .section-head {
+        width: min(760px, 100%);
+        margin: 0 auto 44px;
+        text-align: center;
+      }
+
+      .section-head.left {
+        margin-left: 0;
+        text-align: left;
+      }
+
+      .section-head h2 {
+        margin-bottom: 16px;
+        color: var(--blue);
+        font-size: clamp(32px, 4vw, 54px);
+        font-weight: 900;
+        line-height: 1.08;
+      }
+
+      body.dark .section-head h2,
+      .dark-band .section-head h2 {
+        color: white;
+      }
+
+      .section-head p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 17px;
+        line-height: 1.8;
+      }
+
+      .dark-band .section-head p {
+        color: #cbd5e1;
+      }
+
+      .product-grid,
+      .feature-grid,
+      .contact-grid,
+      .related-grid {
+        display: grid;
+        gap: 24px;
+      }
+
+      .product-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+
+      .feature-grid,
+      .contact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .card {
+        overflow: hidden;
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        background: var(--card);
+        box-shadow: var(--shadow);
+        transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+      }
+
+      .card:hover {
+        transform: perspective(900px) rotateX(2deg) rotateY(-2deg) translateY(-10px);
+        border-color: rgba(249, 115, 22, 0.35);
+        box-shadow: 0 34px 90px rgba(15, 45, 74, 0.26);
+      }
+
+      .product-card {
+        display: block;
+        height: 100%;
+        cursor: pointer;
+        text-align: left;
+      }
+
+      .image-wrap {
+        height: 220px;
+        overflow: hidden;
+        background: #0f172a;
+      }
+
+      .image-wrap img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.7s ease;
+      }
+
+      .card:hover .image-wrap img,
+      .gallery-item:hover img {
+        transform: scale(1.1);
+      }
+
+      .card-body {
+        padding: 22px;
+      }
+
+      .category {
+        margin-bottom: 9px;
+        color: var(--orange);
+        font-size: 11px;
+        font-weight: 900;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+      }
+
+      .card h3 {
+        margin-bottom: 10px;
+        color: var(--blue);
+        font-size: 20px;
+        font-weight: 900;
+      }
+
+      body.dark .card h3 {
+        color: white;
+      }
+
+      .card p,
+      .copy {
+        color: var(--muted);
+        line-height: 1.7;
+      }
+
+      .split {
+        display: grid;
+        grid-template-columns: 0.95fr 1.05fr;
+        align-items: center;
+        gap: 46px;
+      }
+
+      .feature-card {
+        padding: 26px;
+      }
+
+      .feature-icon {
+        display: grid;
+        width: 54px;
+        height: 54px;
+        place-items: center;
+        border-radius: 10px;
+        background: rgba(249, 115, 22, 0.15);
+        color: var(--orange);
+        font-size: 24px;
+        font-weight: 900;
+      }
+
+      .filters {
+        margin-bottom: 36px;
+        padding: 18px;
+      }
+
+      .search-row {
+        position: relative;
+      }
+
+      .search-row input {
+        width: 100%;
+        border: 1px solid var(--border);
+        border-radius: 9px;
+        background: rgba(148, 163, 184, 0.12);
+        color: var(--text);
+        outline: none;
+        padding: 16px 18px;
+        font-weight: 800;
+      }
+
+      .chip-row {
+        display: flex;
+        gap: 9px;
+        margin-top: 14px;
+        overflow-x: auto;
+        padding-bottom: 4px;
+      }
+
+      .chip {
+        flex: 0 0 auto;
+        border: 0;
+        border-radius: 8px;
+        background: rgba(100, 116, 139, 0.16);
+        color: var(--text);
+        cursor: pointer;
+        padding: 10px 13px;
+        font-size: 13px;
+        font-weight: 900;
+        transition: 0.25s ease;
+      }
+
+      .chip.active,
+      .chip:hover {
+        background: var(--orange);
+        color: white;
+      }
+
+      .page {
+        display: none;
+        min-height: 100vh;
+        padding-top: 78px;
+        animation: pageIn 0.45s ease both;
+      }
+
+      .page.active {
+        display: block;
+      }
+
+      .top-space {
+        padding-top: 58px;
+      }
+
+      .detail-layout {
+        display: grid;
+        grid-template-columns: 1.05fr 0.95fr;
+        gap: 42px;
+        align-items: start;
+      }
+
+      .detail-image {
+        overflow: hidden;
+        border-radius: 12px;
+        box-shadow: var(--shadow);
+      }
+
+      .detail-image img {
+        width: 100%;
+        height: 540px;
+        object-fit: cover;
+      }
+
+      .spec-list {
+        display: grid;
+        gap: 12px;
+        margin: 24px 0;
+        padding: 24px;
+      }
+
+      .spec-list p {
+        margin: 0;
+        color: var(--muted);
+        font-weight: 700;
+      }
+
+      .owner-card {
+        position: relative;
+        min-height: 460px;
+        overflow: hidden;
+      }
+
+      .owner-placeholder {
+        display: grid;
+        width: 100%;
+        height: 460px;
+        place-items: center;
+        background:
+          linear-gradient(135deg, rgba(249, 115, 22, 0.22), rgba(15, 45, 74, 0.84)),
+          radial-gradient(circle at top left, rgba(255, 255, 255, 0.18), transparent 34%),
+          var(--blue);
+        color: white;
+        font-size: 58px;
+        font-weight: 900;
+      }
+
+      .owner-card img {
+        width: 100%;
+        height: 460px;
+        object-fit: cover;
+        object-position: center 18%;
+      }
+
+      .owner-card::after {
+        position: absolute;
+        inset: 0;
+        content: "";
+        background: linear-gradient(transparent, rgba(7, 24, 39, 0.92));
+      }
+
+      .owner-info {
+        position: absolute;
+        inset: auto 0 0;
+        z-index: 1;
+        padding: 28px;
+        color: white;
+      }
+
+      .timeline {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+        margin-top: 34px;
+      }
+
+      .gallery {
+        column-count: 4;
+        column-gap: 18px;
+      }
+
+      .gallery-item {
+        display: block;
+        width: 100%;
+        margin: 0 0 18px;
+        overflow: hidden;
+        border: 0;
+        border-radius: 12px;
+        background: var(--card);
+        cursor: pointer;
+        box-shadow: var(--shadow);
+      }
+
+      .gallery-item img {
+        width: 100%;
+        height: 260px;
+        object-fit: cover;
+        transition: transform 0.7s ease;
+      }
+
+      .gallery-item.tall img {
+        height: 360px;
+      }
+
+      .contact-form {
+        padding: 28px;
+      }
+
+      .contact-form .field {
+        width: 100%;
+        margin-top: 14px;
+        border: 1px solid var(--border);
+        border-radius: 9px;
+        background: rgba(148, 163, 184, 0.12);
+        color: var(--text);
+        outline: none;
+        padding: 15px 16px;
+        font-weight: 700;
+      }
+
+      .contact-form textarea {
+        min-height: 150px;
+        resize: vertical;
+      }
+
+      .footer {
+        background: var(--navy);
+        color: white;
+      }
+
+      .footer-grid {
+        display: grid;
+        grid-template-columns: 1.1fr 1fr 1fr;
+        gap: 30px;
+        padding: 52px 0;
+      }
+
+      .footer p,
+      .footer button {
+        color: #cbd5e1;
+      }
+
+      .footer-credit {
+        border: 0;
+        background: transparent;
+        cursor: pointer;
+        padding: 0;
+        text-align: left;
+        text-decoration: underline;
+        text-decoration-color: var(--orange);
+        text-decoration-thickness: 2px;
+        text-underline-offset: 5px;
+      }
+
+      .copyright {
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        padding: 18px;
+        text-align: center;
+        color: #94a3b8;
+        font-size: 14px;
+      }
+
+      .floating {
+        position: fixed;
+        bottom: 22px;
+        left: 18px;
+        z-index: 50;
+        display: grid;
+        gap: 10px;
+      }
+
+      .float-btn,
+      .back-top {
+        display: grid;
+        width: 50px;
+        height: 50px;
+        place-items: center;
+        border: 0;
+        border-radius: 999px;
+        color: white;
+        cursor: pointer;
+        font-size: 20px;
+        font-weight: 900;
+        box-shadow: var(--shadow);
+        transition: 0.25s ease;
+      }
+
+      .float-btn:hover,
+      .back-top:hover {
+        transform: translateY(-4px);
+      }
+
+      .call {
+        background: var(--orange);
+      }
+
+      .whatsapp {
+        background: #22c55e;
+      }
+
+      .back-top {
+        position: fixed;
+        right: 18px;
+        bottom: 22px;
+        z-index: 50;
+        display: none;
+        background: var(--blue);
+      }
+
+      .back-top.show {
+        display: grid;
+      }
+
+      .modal {
+        position: fixed;
+        inset: 0;
+        z-index: 90;
+        display: none;
+        place-items: center;
+        padding: 18px;
+        background: rgba(2, 6, 23, 0.82);
+        backdrop-filter: blur(10px);
+      }
+
+      .modal.show {
+        display: grid;
+        animation: fadeIn 0.25s ease both;
+      }
+
+      .modal-card {
+        position: relative;
+        width: min(560px, 100%);
+        max-height: 90vh;
+        overflow: auto;
+        padding: 30px;
+        animation: zoomIn 0.25s ease both;
+      }
+
+      .modal-card.wide {
+        width: min(980px, 100%);
+      }
+
+      .close {
+        position: absolute;
+        top: 14px;
+        right: 14px;
+        display: grid;
+        width: 42px;
+        height: 42px;
+        place-items: center;
+        border: 0;
+        border-radius: 8px;
+        background: rgba(100, 116, 139, 0.14);
+        color: var(--text);
+        cursor: pointer;
+        font-weight: 900;
+      }
+
+      .reveal {
+        opacity: 0;
+        transform: translateY(34px);
+        transition: opacity 0.7s ease, transform 0.7s ease;
+      }
+
+      .reveal.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      @keyframes typing {
+        0% {
+          width: 0;
+        }
+        45%,
+        100% {
+          width: 100%;
+        }
+      }
+
+      @keyframes shine {
+        0% {
+          transform: translateX(-120%) skewX(-18deg);
+        }
+        100% {
+          transform: translateX(280%) skewX(-18deg);
+        }
+      }
+
+      @keyframes float {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-14px);
+        }
+      }
+
+      @keyframes pageIn {
+        from {
+          opacity: 0;
+          transform: translateY(16px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+        }
+      }
+
+      @keyframes zoomIn {
+        from {
+          opacity: 0;
+          transform: scale(0.92) translateY(20px);
+        }
+      }
+
+      @media (max-width: 980px) {
+        .nav-links {
+          position: fixed;
+          inset: 78px 0 auto;
+          display: none;
+          grid-template-columns: 1fr;
+          padding: 16px;
+          background: rgba(7, 24, 39, 0.96);
+        }
+
+        .nav-links.open {
+          display: grid;
+        }
+
+        .nav-links a {
+          padding: 15px;
+          background: rgba(255, 255, 255, 0.08);
+        }
+
+        .menu-button {
+          display: grid;
+        }
+
+        .hero-inner,
+        .split,
+        .detail-layout,
+        .footer-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .product-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .gallery {
+          column-count: 2;
+        }
+
+        .timeline {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (max-width: 640px) {
+        .brand-subtitle {
+          display: none;
+        }
+
+        .hero h1 {
+          font-size: 42px;
+        }
+
+        .typing {
+          white-space: normal;
+          animation: none;
+          border-right: 0;
+        }
+
+        .product-grid,
+        .feature-grid,
+        .contact-grid,
+        .related-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .gallery {
+          column-count: 1;
+        }
+
+        .detail-image img {
+          height: 340px;
+        }
+      }
+    </style>
+  </head>
+  <body class="dark">
+    <div class="loader" id="loader">
+      <div>
+        <div class="loader-logo">SG</div>
+        <h2>Shree Gayatri Machinery & Tools Center</h2>
+        <p style="color:#cbd5e1;text-align:center">Loading industrial excellence</p>
+      </div>
+    </div>
+
+    <header class="navbar">
+      <div class="nav-inner">
+        <a class="brand" href="#home" data-route="home">
+          <span class="brand-logo">SG</span>
+          <span>
+            <span class="brand-title">Shree Gayatri</span>
+            <span class="brand-subtitle">Machinery & Tools Center</span>
+          </span>
+        </a>
+        <nav class="nav-links" id="navLinks">
+          <a href="#home" data-route="home">Home</a>
+          <a href="#products" data-route="products">Products</a>
+          <a href="#about" data-route="about">About Us</a>
+          <a href="#gallery" data-route="gallery">Gallery</a>
+          <a href="#contact" data-route="contact">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="icon-button" id="themeToggle" type="button" aria-label="Toggle dark mode">Light</button>
+          <button class="icon-button menu-button" id="menuToggle" type="button" aria-label="Open menu">Menu</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="page active" id="home">
+        <div class="hero">
+          <div class="hero-bg" id="heroBg"></div>
+          <div class="container hero-inner">
+            <div class="reveal">
+              <p class="eyebrow">Premium Industrial Machinery Supplier</p>
+              <h1>Shree Gayatri Machinery & Tools Center</h1>
+              <div class="typing">Trusted tools for stronger workshops.</div>
+              <p class="hero-text">
+                Industrial machinery, machine tools, power tools, welding equipment, workshop tools and accessories for professionals across Maharashtra.
+              </p>
+              <div class="actions">
+                <a class="btn" href="tel:+919423444086"><span>Call Now</span></a>
+                <a class="btn secondary" href="https://wa.me/919423444086?text=Hello%20Shree%20Gayatri%20Machinery%20%26%20Tools%20Center%2C%20I%20want%20to%20enquire%20about%20your%20machinery%20and%20tools." target="_blank" rel="noreferrer"><span>WhatsApp</span></a>
+              </div>
+            </div>
+            <div class="counter-grid reveal">
+              <div class="glass-card counter"><strong data-count="500">0+</strong><span>Products Available</span></div>
+              <div class="glass-card counter"><strong data-count="2000">0+</strong><span>Happy Customers</span></div>
+              <div class="glass-card counter"><strong data-count="15">0+</strong><span>Years of Experience</span></div>
+            </div>
+          </div>
+        </div>
+
+        <section class="section">
+          <div class="container">
+            <div class="section-head reveal">
+              <p class="eyebrow">Featured Products</p>
+              <h2>Workshop essentials built for daily performance</h2>
+              <p>Explore dependable machines and accessories selected for repair shops, fabricators, contractors and industrial teams.</p>
+            </div>
+            <div class="product-grid reveal" id="featuredProducts"></div>
+          </div>
+        </section>
+
+        <section class="section dark-band">
+          <div class="container split">
+            <div class="section-head left reveal">
+              <p class="eyebrow">Why Choose Us</p>
+              <h2>A dependable local partner for machinery decisions</h2>
+              <p>We combine practical product knowledge, responsive service and a carefully selected range for industrial and workshop needs.</p>
+              <div class="actions"><a class="btn light" href="#about"><span>Know More</span></a></div>
+            </div>
+            <div class="feature-grid">
+              <div class="glass-card feature-card reveal"><span class="feature-icon">Q</span><h3>Trusted Quality</h3><p>Products selected for durability and daily use.</p></div>
+              <div class="glass-card feature-card reveal"><span class="feature-icon">R</span><h3>Complete Range</h3><p>Machines, power tools, accessories and consumables.</p></div>
+              <div class="glass-card feature-card reveal"><span class="feature-icon">S</span><h3>Fast Support</h3><p>Quick enquiry handling and local assistance.</p></div>
+              <div class="glass-card feature-card reveal"><span class="feature-icon">P</span><h3>Professional Guidance</h3><p>Helpful recommendations for every workshop scale.</p></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container split">
+            <img class="card reveal" src="https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=1100&q=85" alt="Industrial shop equipment" />
+            <div class="reveal">
+              <div class="section-head left">
+                <p class="eyebrow">About Business</p>
+                <h2>Serving Parbhani with machinery, tools and practical support</h2>
+                <p>Owned by Jagannath Choudhari with co-owner Soham Choudhari, the business helps customers find suitable machinery and tools for industrial, workshop and fabrication needs.</p>
+              </div>
+              <div class="actions"><a class="btn" href="#contact"><span>Visit or Enquire</span></a></div>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <section class="page" id="products">
+        <div class="container top-space section">
+          <div class="section-head reveal">
+            <p class="eyebrow">Products</p>
+            <h2>Machines, tools and workshop equipment</h2>
+            <p>Search product categories and tap any card to view specifications, enquiry actions and related options.</p>
+          </div>
+          <div class="card filters reveal">
+            <div class="search-row">
+              <input id="searchInput" type="search" placeholder="Search drilling, welding, grinders..." />
+            </div>
+            <div class="chip-row" id="categoryChips"></div>
+          </div>
+          <div class="product-grid" id="productsGrid"></div>
+        </div>
+      </section>
+
+      <section class="page" id="details">
+        <div class="container top-space section">
+          <a class="eyebrow" href="#products">Back to Products</a>
+          <div class="detail-layout" id="productDetail"></div>
+          <div class="section-head left" style="margin-top:70px">
+            <p class="eyebrow">Related Products</p>
+            <h2>More workshop options</h2>
+          </div>
+          <div class="related-grid product-grid" id="relatedProducts"></div>
+        </div>
+      </section>
+
+      <section class="page" id="about">
+        <div class="container top-space section">
+          <div class="section-head reveal">
+            <p class="eyebrow">About Us</p>
+            <h2>Industrial tools, local trust and professional service</h2>
+            <p>Shree Gayatri Machinery & Tools Center supports workshops, fabricators, repair teams and contractors with dependable machinery and tool solutions.</p>
+          </div>
+          <div class="split">
+            <div class="card owner-card reveal">
+              <div class="owner-placeholder" id="ownerPlaceholder">JC</div>
+              <img id="ownerPhoto" src="public/owner-jagannath.jpg" alt="Jagannath Choudhari" style="display:none" />
+              <div class="owner-info">
+                <p class="eyebrow">Owner</p>
+                <h2>Jagannath Choudhari</h2>
+                <p>Co-Owner: Soham Choudhari</p>
+              </div>
+            </div>
+            <div class="feature-grid">
+              <div class="card feature-card reveal"><span class="feature-icon">C</span><h3>Company Introduction</h3><p class="copy">A professional machinery and tools center located at Gavhane Chowk, Parbhani (Manvatkar), Maharashtra, India.</p></div>
+              <div class="card feature-card reveal"><span class="feature-icon">M</span><h3>Mission</h3><p class="copy">To provide reliable industrial tools and machinery that help customers work faster, safer and with confidence.</p></div>
+              <div class="card feature-card reveal"><span class="feature-icon">V</span><h3>Vision</h3><p class="copy">To become a trusted regional destination for complete workshop machinery, accessories and support.</p></div>
+              <div class="card feature-card reveal"><span class="feature-icon">T</span><h3>Business Values</h3><p class="copy">Quality-first selection, honest guidance, strong relationships and long-term customer trust.</p></div>
+            </div>
+          </div>
+          <div class="timeline reveal">
+            <div class="card feature-card"><span class="feature-icon">1</span><h3>Foundation</h3><p class="copy">Started with a commitment to reliable machinery and tool supply for local workshops.</p></div>
+            <div class="card feature-card"><span class="feature-icon">2</span><h3>Growth</h3><p class="copy">Expanded into power tools, welding equipment, compressors and accessories.</p></div>
+            <div class="card feature-card"><span class="feature-icon">3</span><h3>Today</h3><p class="copy">Serving customers with practical guidance, quality products and responsive support.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="page" id="gallery">
+        <div class="container top-space section">
+          <div class="section-head reveal">
+            <p class="eyebrow">Gallery</p>
+            <h2>Machines, tools and workshop equipment</h2>
+            <p>A visual look at the industrial machinery, tool categories and workshop essentials supplied by the business.</p>
+          </div>
+          <div class="gallery reveal" id="galleryGrid"></div>
+        </div>
+      </section>
+
+      <section class="page" id="contact">
+        <div class="container top-space section">
+          <div class="section-head reveal">
+            <p class="eyebrow">Contact</p>
+            <h2>Visit, call or send a quick enquiry</h2>
+            <p>Reach Shree Gayatri Machinery & Tools Center for industrial machinery, tools, welding equipment and workshop accessories.</p>
+          </div>
+          <div class="split">
+            <div class="contact-grid">
+              <div class="card feature-card reveal"><span class="feature-icon">A</span><h3>Address</h3><p class="copy">Gavhane Chowk, Parbhani (Manvatkar), Maharashtra, India</p></div>
+              <div class="card feature-card reveal"><span class="feature-icon">P</span><h3>Phone Numbers</h3><p class="copy">+91 9423444086 / +91 9356133922</p></div>
+              <div class="card feature-card reveal"><span class="feature-icon">E</span><h3>Email</h3><p class="copy">Email section available for business enquiries.</p></div>
+              <div class="card feature-card reveal"><span class="feature-icon">H</span><h3>Working Hours</h3><p class="copy">Monday to Saturday, 10:00 AM - 8:00 PM</p></div>
+              <div class="actions reveal" style="grid-column:1/-1">
+                <a class="btn" href="tel:+919423444086"><span>Direct Call</span></a>
+                <a class="btn secondary" href="https://wa.me/919423444086?text=Hello%20Shree%20Gayatri%20Machinery%20%26%20Tools%20Center%2C%20I%20want%20to%20enquire%20about%20your%20machinery%20and%20tools." target="_blank" rel="noreferrer"><span>WhatsApp Contact</span></a>
+                <a class="btn light" href="https://www.google.com/maps/search/?api=1&query=Gavhane%20Chowk%20Parbhani%20Manvatkar%20Maharashtra%20India" target="_blank" rel="noreferrer"><span>Google Maps</span></a>
+              </div>
+            </div>
+            <form class="card contact-form reveal">
+              <h2>Contact Form</h2>
+              <input class="field" placeholder="Your Name" />
+              <input class="field" placeholder="Phone Number" />
+              <input class="field" placeholder="Product / Service Needed" />
+              <textarea class="field" placeholder="Message"></textarea>
+              <button class="btn" type="button" style="margin-top:14px"><span>Send Enquiry</span></button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <h3>Shree Gayatri Machinery & Tools Center</h3>
+          <p>Industrial machinery, machine tools, power tools, welding equipment, workshop tools and accessories.</p>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p>Gavhane Chowk, Parbhani (Manvatkar), Maharashtra, India</p>
+          <p>+91 9423444086 / +91 9356133922</p>
+        </div>
+        <div>
+          <h3>Developer Credit</h3>
+          <button class="footer-credit" id="developerOpen" type="button">Website Created & Designed by Vaishnavi Choudhari</button>
+          <p>Proudly Built in India by Vaishnavi Choudhari</p>
+        </div>
+      </div>
+      <div class="copyright">© 2026 Shree Gayatri Machinery & Tools Center. All Rights Reserved.</div>
+    </footer>
+
+    <div class="floating">
+      <a class="float-btn call" href="tel:+919423444086" aria-label="Call now">C</a>
+      <a class="float-btn whatsapp" href="https://wa.me/919423444086?text=Hello%20Shree%20Gayatri%20Machinery%20%26%20Tools%20Center%2C%20I%20want%20to%20enquire%20about%20your%20machinery%20and%20tools." target="_blank" rel="noreferrer" aria-label="WhatsApp">W</a>
+    </div>
+    <button class="back-top" id="backTop" type="button" aria-label="Back to top">Up</button>
+
+    <div class="modal" id="developerModal">
+      <div class="modal-card card">
+        <button class="close" data-close="developerModal" type="button">X</button>
+        <span class="brand-logo" style="width:68px;height:68px;font-size:24px">VC</span>
+        <h2 style="margin-top:22px">Vaishnavi Choudhari</h2>
+        <p class="eyebrow">Web Developer | Designer | Technology Enthusiast</p>
+        <p class="copy">Passionate about creating modern, user-friendly and professional websites that help businesses grow digitally.</p>
+        <div class="actions">
+          <a class="btn" href="mailto:vaishnavichoudhari190@gmail.com"><span>Email</span></a>
+          <a class="btn light" href="mailto:vaishnavichoudhari190@gmail.com?subject=Website%20Project%20Enquiry"><span>Contact</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal" id="lightbox">
+      <div class="modal-card wide card">
+        <button class="close" data-close="lightbox" type="button">X</button>
+        <img id="lightboxImage" src="" alt="Gallery preview" style="width:100%;max-height:76vh;object-fit:contain;border-radius:10px" />
+      </div>
+    </div>
+
+    <script>
+      const phonePrimary = "+919423444086";
+      const whatsappText = "Hello%20Shree%20Gayatri%20Machinery%20%26%20Tools%20Center%2C%20I%20want%20to%20enquire%20about%20your%20machinery%20and%20tools.";
+      const products = [
+        {
+          slug: "pillar-drilling-machine",
+          category: "Drilling Machines",
+          name: "Pillar Drilling Machine",
+          image: "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=1000&q=80",
+          description: "Heavy-duty drilling solution for fabrication, repair shops and production floors.",
+          specs: ["Precision spindle assembly", "Cast iron column", "Adjustable work table", "Industrial motor support"]
+        },
+        {
+          slug: "arc-welding-machine",
+          category: "Welding Machines",
+          name: "Arc Welding Machine",
+          image: "https://images.unsplash.com/photo-1605152276897-4f618f831968?auto=format&fit=crop&w=1000&q=80",
+          description: "Reliable welding equipment for workshops, site maintenance and fabrication work.",
+          specs: ["Stable output current", "Portable body", "Thermal overload protection", "Copper winding options"]
+        },
+        {
+          slug: "cut-off-machine",
+          category: "Cutting Machines",
+          name: "Cut-Off Machine",
+          image: "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=1000&q=80",
+          description: "Fast and accurate metal cutting for daily workshop requirements.",
+          specs: ["High-speed abrasive wheel", "Secure clamp system", "Rigid base frame", "Smooth trigger action"]
+        },
+        {
+          slug: "angle-grinder",
+          category: "Grinders",
+          name: "Angle Grinder",
+          image: "https://images.unsplash.com/photo-1581147036324-c1c88bb4f97b?auto=format&fit=crop&w=1000&q=80",
+          description: "Compact grinding and polishing tool for metal, masonry and maintenance jobs.",
+          specs: ["Ergonomic grip", "Powerful motor", "Guarded wheel housing", "Multiple disc compatibility"]
+        },
+        {
+          slug: "rotary-hammer-drill",
+          category: "Power Tools",
+          name: "Rotary Hammer Drill",
+          image: "https://images.unsplash.com/photo-1572981779307-38b8cabb2407?auto=format&fit=crop&w=1000&q=80",
+          description: "Professional drilling performance for concrete, brick and industrial installation work.",
+          specs: ["Hammer and drill modes", "SDS chuck support", "Anti-slip handle", "Variable speed operation"]
+        },
+        {
+          slug: "air-compressor",
+          category: "Compressors",
+          name: "Air Compressor",
+          image: "https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=1000&q=80",
+          description: "Workshop compressor for pneumatic tools, cleaning and painting applications.",
+          specs: ["Durable tank", "Pressure gauge", "Auto cut-off switch", "Low maintenance pump"]
+        },
+        {
+          slug: "bench-vice",
+          category: "Workshop Equipment",
+          name: "Bench Vice",
+          image: "https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=1000&q=80",
+          description: "Strong gripping support for fitting, filing, cutting and assembly work.",
+          specs: ["Hardened jaws", "Swivel base options", "Heavy casting", "Smooth screw mechanism"]
+        },
+        {
+          slug: "machine-tool-accessories",
+          category: "Machine Tool Accessories",
+          name: "Tool Holders & Accessories",
+          image: "https://images.unsplash.com/photo-1581092160607-ee22731c2d15?auto=format&fit=crop&w=1000&q=80",
+          description: "Essential accessories for precision machining and workshop productivity.",
+          specs: ["Cutters and holders", "Measuring tools", "Chuck accessories", "Workshop consumables"]
+        }
+      ];
+
+      const galleryImages = [
+        "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1581092160607-ee22731c2d15?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1572981779307-38b8cabb2407?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1605152276897-4f618f831968?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1581147036324-c1c88bb4f97b?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=900&q=80"
+      ];
+
+      let activeCategory = "All";
+
+      function productCard(product) {
+        return `
+          <button class="card product-card reveal" type="button" data-product="${product.slug}">
+            <div class="image-wrap"><img src="${product.image}" alt="${product.name}" loading="lazy"></div>
+            <div class="card-body">
+              <p class="category">${product.category}</p>
+              <h3>${product.name}</h3>
+              <p>${product.description}</p>
+            </div>
+          </button>
+        `;
+      }
+
+      function renderProducts() {
+        const query = document.getElementById("searchInput")?.value.toLowerCase() || "";
+        const filtered = products.filter((product) => {
+          const matchesCategory = activeCategory === "All" || product.category === activeCategory;
+          const searchable = `${product.name} ${product.description} ${product.category}`.toLowerCase();
+          return matchesCategory && searchable.includes(query);
+        });
+        document.getElementById("productsGrid").innerHTML = filtered.map(productCard).join("");
+        bindProductClicks();
+        revealNow();
+      }
+
+      function renderFeatured() {
+        document.getElementById("featuredProducts").innerHTML = products.slice(0, 4).map(productCard).join("");
+      }
+
+      function renderCategories() {
+        const categories = ["All", ...new Set(products.map((product) => product.category))];
+        document.getElementById("categoryChips").innerHTML = categories
+          .map((category) => `<button class="chip ${category === activeCategory ? "active" : ""}" type="button" data-category="${category}">${category}</button>`)
+          .join("");
+        document.querySelectorAll("[data-category]").forEach((button) => {
+          button.addEventListener("click", () => {
+            activeCategory = button.dataset.category;
+            renderCategories();
+            renderProducts();
+          });
+        });
+      }
+
+      function bindProductClicks() {
+        document.querySelectorAll("[data-product]").forEach((button) => {
+          button.addEventListener("click", () => {
+            showProduct(button.dataset.product);
+            location.hash = "details";
+          });
+        });
+      }
+
+      function showProduct(slug) {
+        const product = products.find((item) => item.slug === slug) || products[0];
+        document.getElementById("productDetail").innerHTML = `
+          <div class="detail-image reveal"><img src="${product.image}" alt="${product.name}"></div>
+          <div class="reveal">
+            <p class="eyebrow">${product.category}</p>
+            <h1 style="font-size:clamp(38px,5vw,64px);line-height:1.05">${product.name}</h1>
+            <p class="copy" style="font-size:18px">${product.description}</p>
+            <div class="card spec-list">
+              <h3>Product Specifications</h3>
+              ${product.specs.map((spec) => `<p>✓ ${spec}</p>`).join("")}
+            </div>
+            <div class="actions">
+              <a class="btn" href="tel:${phonePrimary}"><span>Call for Price</span></a>
+              <a class="btn light" href="https://wa.me/${phonePrimary.replace("+", "")}?text=${whatsappText}" target="_blank" rel="noreferrer"><span>WhatsApp Enquiry</span></a>
+            </div>
+          </div>
+        `;
+        const related = products.filter((item) => item.slug !== product.slug).slice(0, 3);
+        document.getElementById("relatedProducts").innerHTML = related.map(productCard).join("");
+        bindProductClicks();
+        revealNow();
+      }
+
+      function renderGallery() {
+        document.getElementById("galleryGrid").innerHTML = galleryImages
+          .map((image, index) => `<button class="gallery-item ${index % 3 === 0 ? "tall" : ""}" type="button" data-gallery="${image}"><img src="${image}" alt="Machine and tools gallery ${index + 1}" loading="lazy"></button>`)
+          .join("");
+        document.querySelectorAll("[data-gallery]").forEach((button) => {
+          button.addEventListener("click", () => {
+            document.getElementById("lightboxImage").src = button.dataset.gallery;
+            document.getElementById("lightbox").classList.add("show");
+          });
+        });
+      }
+
+      function setRoute() {
+        const hash = location.hash.replace("#", "") || "home";
+        document.querySelectorAll(".page").forEach((page) => page.classList.toggle("active", page.id === hash));
+        document.querySelectorAll("[data-route]").forEach((link) => link.classList.toggle("active", link.dataset.route === hash));
+        document.getElementById("navLinks").classList.remove("open");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        setTimeout(revealNow, 50);
+      }
+
+      function revealNow() {
+        document.querySelectorAll(".reveal").forEach((element) => observer.observe(element));
+      }
+
+      function animateCounters() {
+        document.querySelectorAll("[data-count]").forEach((counter) => {
+          if (counter.dataset.done) return;
+          counter.dataset.done = "true";
+          const target = Number(counter.dataset.count);
+          let current = 0;
+          const step = Math.max(1, Math.ceil(target / 70));
+          const timer = setInterval(() => {
+            current += step;
+            if (current >= target) {
+              current = target;
+              clearInterval(timer);
+            }
+            counter.textContent = `${current.toLocaleString()}+`;
+          }, 22);
+        });
+      }
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+              if (entry.target.querySelector("[data-count]")) animateCounters();
+            }
+          });
+        },
+        { threshold: 0.14 }
+      );
+
+      renderFeatured();
+      renderCategories();
+      renderProducts();
+      renderGallery();
+      showProduct(products[0].slug);
+      document.getElementById("ownerPhoto").addEventListener("load", () => {
+        document.getElementById("ownerPhoto").style.display = "block";
+        document.getElementById("ownerPlaceholder").style.display = "none";
+      });
+      setRoute();
+      bindProductClicks();
+      revealNow();
+
+      window.addEventListener("hashchange", setRoute);
+      window.addEventListener("load", () => setTimeout(() => document.getElementById("loader").classList.add("hide"), 650));
+      document.getElementById("searchInput").addEventListener("input", renderProducts);
+      document.getElementById("menuToggle").addEventListener("click", () => document.getElementById("navLinks").classList.toggle("open"));
+      document.getElementById("themeToggle").addEventListener("click", () => {
+        document.body.classList.toggle("dark");
+        document.getElementById("themeToggle").textContent = document.body.classList.contains("dark") ? "Light" : "Dark";
+      });
+      document.getElementById("developerOpen").addEventListener("click", () => document.getElementById("developerModal").classList.add("show"));
+      document.querySelectorAll("[data-close]").forEach((button) => {
+        button.addEventListener("click", () => document.getElementById(button.dataset.close).classList.remove("show"));
+      });
+      document.querySelectorAll(".modal").forEach((modal) => {
+        modal.addEventListener("click", (event) => {
+          if (event.target === modal) modal.classList.remove("show");
+        });
+      });
+      document.getElementById("backTop").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+      window.addEventListener("scroll", () => {
+        document.getElementById("backTop").classList.toggle("show", scrollY > 500);
+        document.getElementById("heroBg").style.setProperty("--parallax", `${Math.min(scrollY * 0.18, 140)}px`);
+      });
+    </script>
+  </body>
+</html>
